@@ -26,7 +26,7 @@
     "require-dev": {
         "cakedc/cakephp-phpstan": "^4.3",
         "cakephp/cakephp-codesniffer": "^5.3",
-        "crustum/inertia-cakephp": "dev-main",
+        "crustum/inertia-cakephp": "^1.0",
         "crustum/plugin-manifest": "^1.2",
         "pestphp/pest": "^4.7|^5.0",
         "pestphp/pest-plugin-type-coverage": "^4.0|^5.0",
